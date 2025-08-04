@@ -1,2 +1,2 @@
-##Welcome to the OpenTemplate wiki!
+Welcome to the OpenTemplate wiki!
 (todo)
